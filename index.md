@@ -11,7 +11,8 @@ nav_order: 1
 Welcome to Business English, a course designed to deepen your understanding of business language and documentation in English across different professional contexts. This course focuses on specialized vocabulary, communication strategies, and document types essential for international business environments, particularly in the United States.
 
 ## 📱 Course Designer
-Professor Alaina Brandt of [LocEssentials](https://locessentials.com)  
+**Professor Alaina Brandt** of [LocEssentials](https://locessentials.com)  
+**Email**: [alaina@locessentials.com](mailto:alaina@locessentials.com)  
 **LinkedIn**: [linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)
 
 ## 🎯 Course Objectives

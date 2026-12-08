@@ -91,4 +91,4 @@ This is real professional practice—translators in the industry collaborate exa
 
 ---
 
-**Next:** Learn about the [Course Designer: Alaina Brandt](about-the-course-designer.md)
+**Next:** Learn about the [Course Designer: Alaina Brandt](course-design.md)

@@ -13,15 +13,16 @@ Hello, my name is Alaina Brandt, and I designed these course contents. I am a Sp
 
 Are you interested in collaborating on multilingual technology and NLP? I would love to connect with researchers and professionals who work at the intersection of language and technology.
 
-You can connect with me on LinkedIn: [https://www.linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)
+You can connect with me on LinkedIn: [https://www.linkedin.com/in/alainambrandt/](https://www.linkedin.com/in/alainambrandt/)  
+My email: [alaina@locessentials.com](mailto:alaina@locessentials.com)
 
 Here's wishing you a great deal of success as you work through this course!
 
 ## The LocEssentials Curriculum
 
-<img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/LocCapTransparentTilted.png" alt="Two toned baseball cap in blue with the phrase Loc in white lettering enclosed in a white square on the crown tilted up" width="150" align="left" style="margin-right: 20px; margin-bottom: 10px;">
+<img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/LocCapTransparentTilted.png" alt="Two toned baseball cap in blue with the phrase Loc in white lettering enclosed in a white square on the crown tilted up" width="" align="left" style="margin-right: 20px; margin-bottom: 10px;">
 
-The 
+**Eng401: Business English for the United States** forms part of the [LocEssentials Curriculum](https://locessentials.com/courses/) on translation, localization and technology. We also offer add-ons that you can purchase alongside your work on our open access courses, such as certificates of completion and mentoring sessions. You're cordially invited to check the rest of our courses out. If you have any questions, don't hesitate to reach out to [Alaina Brandt](mailto:alaina@locessentials.com).
 
 ## Acknowledgements
 

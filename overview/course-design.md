@@ -22,7 +22,7 @@ Here's wishing you a great deal of success as you work through this course!
 
 <img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/LocCapTransparentTilted.png" alt="Two toned baseball cap in blue with the phrase Loc in white lettering enclosed in a white square on the crown tilted up" width="100" align="left" style="margin-right: 20px; margin-bottom: 10px;">
 
-**Eng401: Business English for the United States** forms part of the [LocEssentials Curriculum](https://locessentials.com/courses/) on translation, localization and technology. We also offer add-ons that you can purchase alongside your work on our open access courses, such as certificates of completion and mentoring sessions. You're cordially invited to check the rest of our courses out. If you have any questions, don't hesitate to reach out to [Alaina Brandt](mailto:alaina@locessentials.com).
+**Eng401: Business English for the United States** forms part of the [LocEssentials Curriculum](https://locessentials.com/courses/) on translation, localization and technology. We also offer add-ons that you can purchase alongside your work on our open access courses, such as certificates of completion and mentoring sessions. You're cordially invited to check the rest of our courses out. If you have any questions, don't hesitate to [reach out](mailto:alaina@locessentials.com).
 
 ## Acknowledgements
 
@@ -30,4 +30,4 @@ This course was first developed as TR35 Business English after being commissione
 
 ---
 
-**Congratulations!** You've completed the Course Overview section. Next, please check out our class [Emerging Trends Zine](../emerging-trends/zine-page.md). You'll contribute to a class issue or a special individual release in week 15. :)
+**Congratulations!** You've completed the Course Overview section. Next, please check out our class [Emerging Trends Zine](../emerging-trends/zine-page.md). You could contribute to a class issue or a special individual release in week 15. :)

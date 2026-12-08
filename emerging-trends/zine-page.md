@@ -8,13 +8,13 @@ nav_order: 3
 
 The **ENG401 Business English Emerging Trends Zine** is a student-created publication that challenges conventional business thinking and imagines alternative futures for work, innovation, and technology.
 
-As part of their Partial Exam 3, students contribute creative pieces—blackout poetry, manifestos, speculative scenarios, visual art, and more—that critically examine business buzzwords like "digital transformation," "disruption," and "innovation." Rather than accepting these terms at face value, contributors explore what they really mean, who they serve, and what alternative futures might look like.
+As part of their Partial Exam 3, students contribute creative pieces, such as blackout poetry, manifestos, speculative scenarios, visual art, and more, that critically examine business buzzwords like "digital transformation," "disruption," and "innovation." Rather than accepting these terms at face value, contributors explore what they really mean, who they serve, and what alternative futures might look like.
 
 This project is inspired by the Distributed AI Research Institute's [Imagining Possible Futures](https://www.dair-institute.org/imagining-possible-futures) workshop and zine, which invited participants to envision technological futures beyond dominant corporate narratives. Our zine brings this approach to business education, encouraging students to question assumptions and propose transformative alternatives.
 
 ---
 
-## Issues and Releases
+## Issues
 
 ### Issue 1 – Fall 2025
 
@@ -24,15 +24,15 @@ This project is inspired by the Distributed AI Research Institute's [Imagining P
 
 > **[View Issue 1 (PDF)](issues/EMERGING-TRENDS-ZINE-1.pdf)**
 
-This inaugural issue features diverse perspectives on business innovation, the future of work, and technological transformation. Student contributors experimented with multiple formats to make bold statements about the status quo of business—and where it's headed and where it should go.
+This inaugural issue features diverse perspectives on business innovation, the future of work, and technological transformation. Student contributors experimented with multiple formats to make bold statements about the status quo of business, and where it's headed and where it should go.
 
 ---
 
 ## How to Contribute
 
-### Students Taking TR35
+### Students Taking a Class
 
-If you're currently enrolled in TR35 Business English, you'll contribute to the zine as part of Week 15's coursework. Your contribution—whether blackout poetry, manifesto, speculative scenario, or another creative format—will be compiled with your classmates' work into a new zine issue.
+If you're currently enrolled in a class that follows this curriculum, you'll contribute to the zine as part of Week 15's coursework. Your contribution, whether blackout poetry, manifesto, speculative scenario, or another creative format, can be compiled with your classmates' work into a new zine issue.
 
 **See the full assignment:** [Emerging Business Trends Zine Assignment](../unit5/week15/emerging-business-trends-zine-assignment.md)
 

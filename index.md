@@ -59,7 +59,7 @@ The course concludes with a **"Show & Tell"** project that simulates authentic b
 
 ## 🤖 Using Course Materials with GAI Tools
 
-All course content is written in [**Markdown format**](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) for easy integration with AI learning tools. Content written in markdown format can be better "understood" by generative AI tools, as the hierarchy and emphasis of content is clearly communicated through symbols. You can learn more about the philosophy behind the Markdown design here: [How to Use these Course Contents](how-to-use.md).
+All course content is written in [**Markdown format**](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) for easy integration with AI learning tools. Content written in markdown format can be better "understood" by generative AI tools, as the hierarchy and emphasis of content is clearly communicated through symbols. You can learn more about the philosophy behind the Markdown design here: [How to Use these Course Contents](overview/how-to-use.md).
 
 ---
 

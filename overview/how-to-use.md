@@ -32,7 +32,7 @@ As previously stated, all course content is written in Markdown format (.md) for
 
 To download any lesson as a markdown file for use with GAI tools:
 
-1. **Visit our course repository**: [github.com/alainamb/uic_tr-35-business-english-II](https://github.com/locessentials/eng401-business-english-us)
+1. **Visit our course repository**: [github.com/locessentials/eng401-business-english-us](https://github.com/locessentials/eng401-business-english-us)
 2. **Navigate to any lesson file** (files ending in `.md`)
 3. **Click the file name** to open it
 4. **Click the three dots** in the top right

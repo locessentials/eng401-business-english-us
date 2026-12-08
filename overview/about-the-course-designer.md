@@ -21,6 +21,8 @@ Here's wishing you a great deal of success as you work through this course!
 
 <img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/LocCapTransparentTilted.png" alt="Two toned baseball cap in blue with the phrase Loc in white lettering enclosed in a white square on the crown tilted up" width="150" align="left" style="margin-right: 20px; margin-bottom: 10px;">
 
+The 
+
 ## Acknowledgements
 
 This course was first developed as TR35 Business English after being commissioned to be taught in the undergraduate Translation, Localization and Interpreting program at the [Universidad Intercontinental](https://www.uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) in Mexico City in the fall of 2025. The course was built with the help of Claude Sonnet 4-4.5, and the course outline was established based on syllabi for previous versions of the course and complementary courses taught by other professors.

@@ -51,7 +51,7 @@ This final unit builds on all previous learning and synthesizes your business En
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit5/unit5-overview.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit5/unit5-overview.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

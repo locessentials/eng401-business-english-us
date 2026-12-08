@@ -21,7 +21,7 @@ The first two sections of today's lesson draw from that chapter. Students intere
 
 Understanding workflows is essential because you cannot effectively manage what you do not understand. Before we can optimize processes, control quality, or troubleshoot problems, we must first comprehend how work flows from one stage to the next, what inputs each stage requires, and what outputs each stage produces. This understanding allows managers to identify bottlenecks, strategic points for quality control, and opportunities for efficiency improvements.
 
-![Translation Production Workflow](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit3/week8/images/ProductionWorkflow.png)
+![Translation Production Workflow](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit3/week8/images/ProductionWorkflow.png)
 
 A production workflow is a continuous series of planned actions that connect the initial work performed to produce content with the final activity that results in the finished product or service. The image above presents a translation production workflow, in which work is scoped and then quoted, prepared and then run through TEP (translation, editing, proofreading), and finally formatted, reviewed and delivered.
 
@@ -108,7 +108,7 @@ Feel free to explore additional methodologies such as Waterfall, Scrum, or other
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit3/week8/intro-production-mgmt.md) and download it.
+Find this file [on our repo](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit3/week8/intro-production-mgmt.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

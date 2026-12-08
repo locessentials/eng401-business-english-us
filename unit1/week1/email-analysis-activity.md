@@ -97,7 +97,7 @@ The insights you gather today will directly inform the workshop in our next clas
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit1/week1/email-analysis-activity.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit1/week1/email-analysis-activity.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

@@ -87,7 +87,7 @@ Your final activity in partners is to brainstorm answers together to questions a
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week12/professional-development-example.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week12/professional-development-example.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

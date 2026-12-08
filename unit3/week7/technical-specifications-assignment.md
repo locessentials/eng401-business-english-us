@@ -117,7 +117,7 @@ Consider these questions as you work:
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit3/week7/technical-specifications-assignment.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit3/week7/technical-specifications-assignment.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

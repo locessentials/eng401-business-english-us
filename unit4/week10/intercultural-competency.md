@@ -88,7 +88,7 @@ Pick one of these areas, review the contents associated with that skill, and the
 | [Developing Empathy](https://ecampusontario.pressbooks.pub/interculturalcompetence/chapter/developing-empathy%e2%80%af) | - Reflect on the difference between empathy and sympathy in intercultural contexts. When might trying to "relate" to someone's experience actually create distance rather than connection?<br>- How can you develop empathy for cultural experiences or perspectives that are completely outside your own frame of reference?<br>- In your work as a language professional, how might cultural empathy enhance your ability to capture not just the words, but the emotional and cultural context of a message? |
 
 ## 📥 Download this Content
-Find this file [on our repo](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit4/week10/intercultural-competency.md) and download it.
+Find this file [on our repo](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit4/week10/intercultural-competency.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

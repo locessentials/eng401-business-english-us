@@ -302,7 +302,7 @@ Your final project represents not just the culmination of this course, but the b
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/final-project/final-project-instructions.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/final-project/final-project-instructions.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

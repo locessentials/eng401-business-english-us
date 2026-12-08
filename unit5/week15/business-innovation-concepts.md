@@ -191,7 +191,7 @@ As you work through this topic, consider:
 5. What role does language play in shaping expectations around business change? How does this relate to your work as language professionals?
 
 ## 📥 Download this Content
-Find this file [on our repo](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit5/week15/business-innovation-concepts.md) and download it.
+Find this file [on our repo](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit5/week15/business-innovation-concepts.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

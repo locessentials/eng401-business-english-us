@@ -43,7 +43,7 @@ If you're currently enrolled in TR35 Business English, you'll contribute to the 
 If you're teaching a business communication, translation, or related course and want to create a zine with your students, you're welcome to adapt our assignment and share the results.
 
 **To contribute your class's zine:**
-1. Fork our [GitHub repository](https://github.com/alainamb/uic_tr35-business-english-II)
+1. Fork our [GitHub repository](https://github.com/locessentials/eng401-business-english-us)
 2. Add your zine issue to the `emerging-trends/issues/` folder
 3. Submit a pull request with your contribution
 
@@ -64,7 +64,7 @@ To propose an individual contribution, contact the course instructor through the
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/emerging-trends/zine-page.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/emerging-trends/zine-page.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

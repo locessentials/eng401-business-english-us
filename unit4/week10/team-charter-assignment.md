@@ -47,7 +47,7 @@ By the end of this assignment, you will be able to:
 
 ### Step 2: Review the team charter template and identify areas for improvement
 
-**Download the template:** Access the Team Charter template provided in the [References](https://github.com/alainamb/uic_tr35-business-english-II/tree/main/unit4/week10/references) section. This template covers essential sections including:
+**Download the template:** Access the Team Charter template provided in the [References](https://github.com/locessentials/eng401-business-english-us/tree/main/unit4/week10/references) section. This template covers essential sections including:
 - Team Charter Statement (your team's commitment to one another)
 - Objectives (what you aim to accomplish and learn)
 - Values (principles guiding your work)
@@ -151,7 +151,7 @@ Consider these questions as you develop your charter:
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week10/team-charter-assignment.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week10/team-charter-assignment.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

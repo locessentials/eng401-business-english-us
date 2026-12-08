@@ -128,7 +128,7 @@ Get in touch with your peers or your course instructor for help with:
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/overview/extra-credit.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/overview/extra-credit.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:
@@ -139,4 +139,4 @@ Copy the downloaded content and try it with these prompts:
 
 ---
 
-**Next:** Review the [Bibliography](bibliography.md) for course resources and recommended readings.
+**Next:** Learn [How to Use these Course Contents](how-to-use.md) so as to take full advantage of course materials that were designed to be used with GAI.

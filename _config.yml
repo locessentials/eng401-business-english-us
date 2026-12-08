@@ -7,6 +7,9 @@ remote_theme: just-the-docs/just-the-docs
 # Color scheme (optional)
 color_scheme: uic
 
+# Favicon (optional)
+favicon_ico: "/imagenes/favicon.ico"
+
 # Enable search
 search_enabled: true
 search:
@@ -19,7 +22,7 @@ search:
 nav_sort: case_insensitive
 
 # Footer
-footer_content: "Copyright &copy; 2026 LocEssentials. Course materials for educational use."
+footer_content: "CC BY 4.0 2026 LocEssentials. Course materials for educational use."
 
 # Plugins
 plugins:

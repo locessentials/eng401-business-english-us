@@ -147,7 +147,7 @@ The global business community needs skilled professionals who can bridge communi
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/conclusion/course-conclusion.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/conclusion/course-conclusion.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:
@@ -159,3 +159,6 @@ Copy the downloaded content and try it with these prompts:
 ---
 
 **Congratulations!** You have successfully completed Business English II and are ready to apply your comprehensive business communication skills in professional contexts. Continue building your expertise through real-world practice and ongoing professional development.
+
+**Next:** Reference the [Course Bibliography](../bibliography.md) any time and review recommended readings.
+

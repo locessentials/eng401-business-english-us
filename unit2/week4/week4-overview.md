@@ -39,12 +39,12 @@ This week focuses on legal document structures and conventions, contract termino
 
 ## Learning Resources
 - Example contracts
-- [9 Clauses to Include in Every NDA by Axial](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/references/Axial_9-Clauses-to-Include-in-Every-NDA.pdf)
+- [9 Clauses to Include in Every NDA by Axial](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/references/Axial_9-Clauses-to-Include-in-Every-NDA.pdf)
 
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/week4-overview.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/week4-overview.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

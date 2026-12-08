@@ -65,7 +65,7 @@ Rather than selecting from open-ended business topics, this project focuses spec
 
 ## Project Instructions
 
-Working in groups of 3-5 students, you will select a job search subtopic, research it thoroughly, create a professional presentation, write a detailed report, record your presentation delivery, and optionally participate in peer evaluation activities.
+Working individually or in a group, you will select a job search subtopic, research it thoroughly, create a professional presentation, write a detailed report, record your presentation delivery, and optionally participate in peer evaluation activities.
 
 ### Timeline (Weeks 16-18)
 
@@ -82,10 +82,10 @@ Working in groups of 3-5 students, you will select a job search subtopic, resear
 
 ### Step by Step
 
-#### Step 1: Group Formation and Topic Selection
-- Form groups of 3-5 students
+#### Step 1: Topic Selection and Group Formation
+- Work individually or get a group together
 - Select a business topic relevant to the course (examples: sustainable business practices, cross-cultural negotiation strategies, digital transformation in traditional industries, ethical leadership in global business)
-- Submit your topic and group members for approval
+- Submit your topic and any group members for approval
 
 #### Step 2: Research and Content Development
 - Conduct thorough research using credible sources
@@ -98,7 +98,7 @@ Working in groups of 3-5 students, you will select a job search subtopic, resear
 - Record your presentation (8-12 minutes)
 - Submit all materials by the end of Week 16
   - Project package to course assignment
-  - Post and link to your video in `Final Projects` channel 
+  - Post and link to your video in the relevant class communication channels 
 
 #### Step 4: Peer Evaluation (Optional but recommended)
 - Review two presentations from other groups
@@ -197,7 +197,7 @@ Working in teams mirrors real business project structures while building your ab
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/overview/final-project.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/overview/final-project.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

@@ -42,7 +42,7 @@ Consider the following questions after reading about translation quality managem
 
 ## Correcting Quality One Non-Conforming Output at a Time
 
-![A yellow broken robot on the ground](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit3/week9/images/broken-robot.png)
+![A yellow broken robot on the ground](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit3/week9/images/broken-robot.png)
 
 A non-conforming output, or a non-conforming product, is one that does not meet requirements, given the specifications and the developmental step at which point any non-conformities are identified. Non-conformities are essentially errors in the output, but not every output with errors is considered non-conforming. For example, in production workflows, we expect that a translation will be delivered with some errors. That is why editing is planned after translation so those errors can be rectified. A non-conforming output is therefore one that surpasses the error threshold for the given step.
 
@@ -125,7 +125,7 @@ The goal of investigations into non-conforming outputs are two-fold: we need to 
 While the focus of this module is investigating outputs that do not meet acceptable quality thresholds, outputs that exceed acceptable quality thresholds need to be addressed as well. When outputs exceed expectations, it may be that the level of quality provided is too far above the rates being paid for the output. Or an excellent team combination or a better way of running a process may have been discovered, and that excellence is something you’d like to investigate and replicate!
 
 ## 📥 Download this Content
-Find this file [on our repo](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit3/week9/quality-mgmt-systems.md) and download it.
+Find this file [on our repo](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit3/week9/quality-mgmt-systems.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

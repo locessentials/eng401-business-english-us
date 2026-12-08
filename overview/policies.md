@@ -16,6 +16,8 @@ There are 3 partial exams over the four months of the course. The course ends wi
 
 ## Overall Grading Structure
 
+For courses that require a grading structure, this course was designed for the grading structure below.
+
 | Category | Percentage of Grade | Detailed description of points available |
 | -------- | ------------------- | ---------------------------------------- | 
 | **Attendance & Participation** | 30% | 1 point per class, 2 days a week, 15 weeks required<br>2 extra credit points available for attending more than 30 classes | 
@@ -34,11 +36,12 @@ A great deal of success is measured just in showing up where one needs to be at 
 - **0 points:** Any of the following:
   - Attending but not participating
   - Attending but clearly unprepared
+  - Attending but disrespectfully disruptive
   - Not attending class
 
-**Class Meeting Details:**  
-- **More than 30 total meetings available** during this course
-- **Perfect attendance:** An excellent foundation to success that is rewarded in this class. Attend all available class meetings and get up to **2 extra credit points.**
+**Class Meeting Recommendations:**  
+- **More than 30 total meetings available**, with course meetings twice a week
+- **Perfect attendance:** An excellent foundation to success that is rewarded in this class. Attend all available class meetings (above 30) and get up to **2 extra credit points.**
 
 ## Late Assignment Policy
 
@@ -51,7 +54,7 @@ Late assignments are not generally accepted in this course. For people taking th
 
 ## Group Work Policy
 
-Group work is an essential component of this course, particularly for the final project and various collaborative assignments throughout the semester.
+Group work is an essential component of any course, particularly of bigger projects like the final project and in collaborative assignments.
 
 **Group Work Expectations:**
 - **Attend all group meetings** and contribute meaningfully to your team's work
@@ -131,7 +134,7 @@ Plagiarism of work from other students or online resources, as well as submissio
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/overview/policies.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/overview/policies.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:
@@ -141,4 +144,4 @@ Copy the downloaded content and try it with these prompts:
 
 ---
 
-**Next:** Explore the [Bibliography](bibliography.md) for course resources and recommended readings.
+**Next:** Check out the [Custom Extra Credit](bibliography.md) you can design for yourself as part of this class.

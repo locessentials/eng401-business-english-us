@@ -51,7 +51,7 @@ Start the lesson by watching the video "Why Diverse Teams Are Smarter," in which
 
 > Watch the video: [Why Diverse Teams are Smarter](https://youtu.be/1JdDPYFPwUo?si=iie7YQixokWlnL64) via Columbia Business School
 >
-> View the transcript: [Phillips_WhyDiverseTeamsAreSmarter_Transcript.pdf](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week10/references/Phillips_WhyDiverseTeamsAreSmarter_Transcript.pdf)
+> View the transcript: [Phillips_WhyDiverseTeamsAreSmarter_Transcript.pdf](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week10/references/Phillips_WhyDiverseTeamsAreSmarter_Transcript.pdf)
 
 #### Knowledge Check: Diverse Teams Are Smarter
 
@@ -84,7 +84,7 @@ After watching the video, check your understanding by taking this quiz.
 
 Then take a look at the "Advice on Teamwork" booklet. This booklet contains advice on a variety of topics associated with working in teams, including team formation, picking leaders, and escalating issues. Pick one of the topics from the booklet that most interests you. Read about the topic, and then make a post to our `ICC Teamwork` channel on Teams about your key takeaways about the topic. You can read through the entire booklet later too!
 
-> Booklet: [Brandt_MyAdviceForWorkingInTeams_EN-US.pdf](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week10/references/Brandt_MyAdviceForWorkingInTeams_EN-US.pdf)
+> Booklet: [Brandt_MyAdviceForWorkingInTeams_EN-US.pdf](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week10/references/Brandt_MyAdviceForWorkingInTeams_EN-US.pdf)
 
 **Topics**
 
@@ -150,7 +150,7 @@ Now that you've worked through the first activities on teamwork for this week, d
 - In what ways are you an excellent team member? What about your style of teamwork needs work?
 
 ## 📥 Download this Content
-Find this file [on our repo](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit4/week10/teamwork-intro.md) and download it.
+Find this file [on our repo](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit4/week10/teamwork-intro.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

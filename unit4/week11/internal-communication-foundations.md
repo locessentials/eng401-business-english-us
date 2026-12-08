@@ -53,7 +53,7 @@ The Society for Human Resource Management's toolkit on organizational communicat
 - **Effective communication**: Builds morale, satisfaction, and engagement; reduces misunderstandings and potential legal issues; improves processes and efficiency
 - **Ineffective communication**: Increases chances for misunderstandings; damages relationships; breaks trust; increases anger and hostility
 
-[Read the full SHRM toolkit](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week11/references/SHRM_ManagingOrganizationalCommunication_2021.pdf)
+[Read the full SHRM toolkit](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week11/references/SHRM_ManagingOrganizationalCommunication_2021.pdf)
 
 #### Critical Analysis Questions
 
@@ -92,7 +92,7 @@ This study investigates how **symmetrical internal communication** and **leaders
 - It fully mediates the relationship between communication and organizational identification
 - "It is essentially how employees *feel* about the organization that produces the degree of identification"
 
-[Read the full article](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week11/references/Yue_Men_Ferguson_EffectsOfInternalCommunication_2020.pdf)
+[Read the full article](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week11/references/Yue_Men_Ferguson_EffectsOfInternalCommunication_2020.pdf)
 
 #### Critical Analysis Questions
 
@@ -133,7 +133,7 @@ Welch and Jackson's influential article argues that internal communication has b
 - **Consistent messaging** across all four dimensions prevents mixed signals
 - Leaders at all levels must be "coached on their role in ensuring effective companywide communication"
 
-[Read the full article](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week11/references/Welch_Jackson_RethinkingInternalCommunication_2007.pdf)
+[Read the full article](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week11/references/Welch_Jackson_RethinkingInternalCommunication_2007.pdf)
 
 #### Critical Analysis Questions
 
@@ -162,7 +162,7 @@ Consider these questions as you think about the readings and your own experience
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit4/week11/internal-communication-foundations.md) and download it.
+Find this file [on our repo](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit4/week11/internal-communication-foundations.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

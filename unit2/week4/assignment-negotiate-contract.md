@@ -28,7 +28,7 @@ By the end of this assignment, you will be able to:
 
 ### Step 1: Study Professional NDA Standards
 
-**Read:** ["9 Clauses to Include in Every NDA" by Axial](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/references/Axial_9-Clauses-to-Include-in-Every-NDA.pdf)
+**Read:** ["9 Clauses to Include in Every NDA" by Axial](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/references/Axial_9-Clauses-to-Include-in-Every-NDA.pdf)
 
 This document outlines essential concepts for understanding NDAs, including:
 - **One-way vs. mutual agreements:** Who benefits from different structures
@@ -38,7 +38,7 @@ This document outlines essential concepts for understanding NDAs, including:
 
 ### Step 2: Enhance Your Negotiation Skills (Optional)
 
-**Additional Resource:** [Negotiation Skills Report by Harvard Law School Program on Negotiation](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/references/Negotiation_Skills_Free_Report.pdf)
+**Additional Resource:** [Negotiation Skills Report by Harvard Law School Program on Negotiation](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/references/Negotiation_Skills_Free_Report.pdf)
 
 Key insights for contract discussions:
 - Preparing for difficult questions or pushback
@@ -172,7 +172,7 @@ Key insights for contract discussions:
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/assignment-negotiate-contract.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/assignment-negotiate-contract.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

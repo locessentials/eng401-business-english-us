@@ -2,7 +2,7 @@
 layout: default
 title: How to Use these Course Contents
 parent: Overview
-nav_order: 6
+nav_order: 5
 ---
 
 # How to Use these Course Contents
@@ -32,7 +32,7 @@ As previously stated, all course content is written in Markdown format (.md) for
 
 To download any lesson as a markdown file for use with GAI tools:
 
-1. **Visit our course repository**: [github.com/alainamb/uic_tr-35-business-english-II](https://github.com/alainamb/uic_tr35-business-english-II)
+1. **Visit our course repository**: [github.com/alainamb/uic_tr-35-business-english-II](https://github.com/locessentials/eng401-business-english-us)
 2. **Navigate to any lesson file** (files ending in `.md`)
 3. **Click the file name** to open it
 4. **Click the three dots** in the top right
@@ -62,7 +62,7 @@ GitHub not only allows you to download materials, but also to contribute to the 
 ### How to Fork the Repository
 
 1. **Create a GitHub account:** [https://github.com/](https://github.com/)
-2. **Visit the course repository**: [github.com/alainamb/uic_tr35-business-english-II](https://github.com/alainamb/uic_tr35-business-english-II)
+2. **Visit the course repository**: [github.com/locessentials/eng401-business-english-us](https://github.com/locessentials/eng401-business-english-us)
 3. **Click the "Fork" button** in the upper right corner
 4. **Confirm creation** of your personal copy
 5. **Customize your fork** according to your educational or learning needs
@@ -91,4 +91,4 @@ This is real professional practice—translators in the industry collaborate exa
 
 ---
 
-**Congratulations!** You've completed the Course Overview section. Next, please check out our class [Emerging Trends Zine](../emerging-trends/zine-page.md). You'll contribute to a class issue or a special individual release in week 15. :)
+**Next:** Learn about the [Course Designer: Alaina Brandt](about-the-course-designer.md)

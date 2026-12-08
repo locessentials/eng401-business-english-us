@@ -1,8 +1,7 @@
 ---
 layout: default
 title: Bibliography
-parent: Overview
-nav_order: 4
+nav_order: 11
 ---
 
 # Course Bibliography
@@ -19,7 +18,7 @@ This bibliography is the collection of references that the course designer consi
 - [GitHub Pages documentation](https://docs.github.com/en/pages)
 - [Markdown format](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) as explained by GitHub
 - [Software is Changing (Again)](https://youtu.be/LCEmiRjPEtQ?si=mF66ukvERR6BPUc7) - Andrej Karpathy's 2025 Y Combinator talk
-- [github.com/alainamb/uic_tr35-business-english-II](https://github.com/alainamb/uic_tr35-business-english-II) - Course repository
+- [github.com/locessentials/eng401-business-english-us](https://github.com/locessentials/eng401-business-english-us) - Course repository
 - [Translation, Localization and Interpreting program](https://www.uic.mx/licenciaturas/traduccion-localizacion-e-interpretacion/) - Universidad Intercontinental, Mexico City
 
 ### Unit 1: Business Communication & Ethics
@@ -49,8 +48,8 @@ This bibliography is the collection of references that the course designer consi
 - [Herod Clause](https://waywordradio.org/herod-clause/) segment from "A Way with Words" radio show
 - [Red Flags in Localization Contracts](https://www.youtube.com/watch?v=shamGJQFAKA) by Alaina Brandt
 - [How the So-Called Translation Industry Turned "Confidentiality Agreements" into Declarations of Acceptance of Servitude](https://patenttranslator.wordpress.com/2013/09/21/how-the-so-called-translation-industry-converted-confidentiality-agreements-into-declarations-of-acceptance-of-servitude/) by patenttranslator
-- [ICA adapted from the American Translators Association (ATA) model contract](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/references/ATA-ICA-Example.pdf)
-- [Purchase Order](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/references/PO-Example.pdf) example developed by Alaina Brandt
+- [ICA adapted from the American Translators Association (ATA) model contract](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/references/ATA-ICA-Example.pdf)
+- [Purchase Order](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/references/PO-Example.pdf) example developed by Alaina Brandt
 - [Unraveling Translation Service Contracts](https://www.atanet.org/resources/unraveling-translation-service-contracts/) by Paula Arturo
 - [Risky Business: The Five Biggest IP Mistakes Startups Make](https://www.wipo.int/wipo_magazine/en/2018/04/article_0007.html) - WIPO Magazine
 - [Visualizing the Length of the Fine Print, for 14 Popular Apps](https://www.visualcapitalist.com/terms-of-service-visualizing-the-length-of-internet-agreements/) - Visual Capitalist infographic
@@ -132,7 +131,7 @@ This bibliography is the collection of references that the course designer consi
 
 #### Week 10: Teamwork & Intercultural Competency
 - [Why Diverse Teams are Smarter](https://youtu.be/1JdDPYFPwUo?si=iie7YQixokWlnL64) - Interview of Katherine Phillips via Columbia Business School
-- [My Advice For Working In Teams](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week10/references/Brandt_MyAdviceForWorkingInTeams_EN-US.pdf) by Alaina Brandt
+- [My Advice For Working In Teams](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week10/references/Brandt_MyAdviceForWorkingInTeams_EN-US.pdf) by Alaina Brandt
 - [Why Diverse Teams Are Smarter](https://hbr.org/2016/11/why-diverse-teams-are-smarter) - By Rock and Grant via HBR
 - [The Trouble with Homogenous Teams](https://sloanreview.mit.edu/article/the-trouble-with-homogeneous-teams/) - Evan Apfelbaum and Martha E. Mangelsdorf, MIT Sloan Management Review
 - _Me and White Supremacy: Combat Racism, Change the World, and Become a Good Ancestor_ - Book by Layla F. Saad
@@ -160,9 +159,9 @@ This bibliography is the collection of references that the course designer consi
 - Dogs Playing Poker image from 1894 by Cassius Marcellus Coolidge
 
 #### Week 11: Internal Corporate Communications
-- [Managing Organizational Communication](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week11/references/SHRM_ManagingOrganizationalCommunication_2021.pdf) - Society for Human Resource Management
-- [Examining the Effects of Internal Communication and Emotional Culture](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week11/references/Yue_Men_Ferguson_EffectsOfInternalCommunication_2020.pdf) by Men, Yue & Ferguson
-- [Rethinking Internal Communication: A Stakeholder Approach](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week11/references/Welch_Jackson_RethinkingInternalCommunication_2007.pdf) by Welch & Jackson, 2007
+- [Managing Organizational Communication](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week11/references/SHRM_ManagingOrganizationalCommunication_2021.pdf) - Society for Human Resource Management
+- [Examining the Effects of Internal Communication and Emotional Culture](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week11/references/Yue_Men_Ferguson_EffectsOfInternalCommunication_2020.pdf) by Men, Yue & Ferguson
+- [Rethinking Internal Communication: A Stakeholder Approach](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week11/references/Welch_Jackson_RethinkingInternalCommunication_2007.pdf) by Welch & Jackson, 2007
 - [DEI Lighthouse Programme](https://www.weforum.org/stories/2024/01/organizations-impactful-corporate-dei-initiatives) by via World Economic Forum
 - [Layoffs Are Painful But You Can Communicate Them Compassionately](https://hbr.org/2022/11/layoffs-are-painful-but-you-can-communicate-them-compassionately) via HBR
 - [Communicating in a Crisis: What, When, and How](https://www.ccl.org/articles/leading-effectively-articles/communicating-in-a-crisis-what-when-and-how) via the Center for Creative Leadership  
@@ -263,12 +262,10 @@ within the business realm, encouraging nuanced thinking about ethical behavior i
 Accessible: Available through HBR online - 2 free articles can be viewed per month.
 ```
 
-**Last updated:** 2025-12-18
-
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/overview/bibliography.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/bibliography.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:
@@ -277,7 +274,8 @@ Copy the downloaded content and try it with these prompts:
 - "How can I evaluate if a business article is credible and current?"
 - "Create a research strategy for finding resources about [specific business topic]"
 
+
 ---
 
-**Next:** Learn about the [Course Designer: Alaina Brandt](about-the-course-designer.md)
+**Finally:** Do a quick review of the [CC BY 4.0](LICENSE.md) license under which LocEssentials has published this course to understand how you can use these materials.
 

@@ -89,7 +89,7 @@ All team members have access to these boards and are expected to update their ta
 
 ## 📥 Download this Content
 
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit3/week8/pm-plan-example.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit3/week8/pm-plan-example.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

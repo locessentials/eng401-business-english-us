@@ -10,7 +10,7 @@ nav_order: 2
 
 ## Introduction
 
-As you read in last week's **[My Advice for Working in Teams](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit4/week10/references/Brandt_MyAdviceForWorkingInTeams_EN-US.pdf)** booklet: "When working in teams, be aware of how bias affects how you interpret one another’s communication too. In the book *Me and White Supremacy* by Layla Saad, **tone policing** is defined as focusing on the tone of a message rather than the content within a message. In the context of the United States, which is built upon systemic racism and sexism, people of color and women who do not conform to the expectations around positivity, for instance, are much more likely to be harshly labeled, which causes them to have to spend more time tone policing themselves. This can effectively silence them in their environment."
+As you read in last week's **[My Advice for Working in Teams](https://github.com/locessentials/eng401-business-english-us/blob/main/unit4/week10/references/Brandt_MyAdviceForWorkingInTeams_EN-US.pdf)** booklet: "When working in teams, be aware of how bias affects how you interpret one another’s communication too. In the book *Me and White Supremacy* by Layla Saad, **tone policing** is defined as focusing on the tone of a message rather than the content within a message. In the context of the United States, which is built upon systemic racism and sexism, people of color and women who do not conform to the expectations around positivity, for instance, are much more likely to be harshly labeled, which causes them to have to spend more time tone policing themselves. This can effectively silence them in their environment."
 
 **This creates a critical tension in corporate internal communication:**
 
@@ -126,7 +126,7 @@ Consider these questions as you think about navigating authenticity and politica
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit4/week11/navigating-authenticity-dei.md) and download it.
+Find this file [on our repo](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit4/week11/navigating-authenticity-dei.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

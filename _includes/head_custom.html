@@ -1,0 +1,12 @@
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href^='http']").forEach(function (link) {
+      if (link.hostname !== window.location.hostname) {
+        link.target = "_blank";
+        link.rel = "noopener";
+      }
+    });
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>

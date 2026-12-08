@@ -63,13 +63,13 @@ The weekly outlines are written as if the course has two two-hour class meetings
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/overview/overview.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/overview/overview.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:
 - "Help me create a study schedule for this 17-week course"
 - "Explain how these units build on each other progressively"  
-- "What skills from Unit 1 will I need for success in Unit 5?"
+- "What skills from Unit 1 will I need to suceed in Unit 5?"
 - "Create a checklist of competencies I should track throughout the course"
 
 ---

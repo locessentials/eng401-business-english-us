@@ -62,7 +62,7 @@ Translation and localization work between translators and agencies typically inv
 
 ### Example 2: Independent Contractor Agreement
 
-**Based on [American Translators Association (ATA) model contract](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/references/ATA-ICA-Example.pdf) used until 2022**
+**Based on [American Translators Association (ATA) model contract](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/references/ATA-ICA-Example.pdf) used until 2022**
 
 **Professional Standards Included**
 - References ATA Code of Ethics and Professional Practice
@@ -81,7 +81,7 @@ Translation and localization work between translators and agencies typically inv
 - Definition of confidential information
 - Termination notice period
 
-### Example 3: [Purchase Order](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/references/PO-Example.pdf)
+### Example 3: [Purchase Order](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/references/PO-Example.pdf)
 
 **Project-specific document covering**
 - Exact scope of work and deliverables
@@ -266,7 +266,7 @@ Create a brief analysis (300-500 words) that includes:
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit2/week4/understanding-typical-contracts.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit2/week4/understanding-typical-contracts.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

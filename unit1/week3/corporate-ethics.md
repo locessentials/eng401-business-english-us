@@ -24,7 +24,7 @@ By the end of this activity, you will be able to:
 The Harvard Business Review article "Is Business Bluffing Ethical?" was published in 1968 by Albert Z. Carr. While the article contains language and references that reflect the social norms of its time (which may seem dated or offensive today), it presents an important perspective on the relationship between personal ethics and business practices.
 
 ### Reading the Article
-**Available in our [references folder](https://github.com/alainamb/uic_tr35-business-english-II/tree/main/unit1/week3/references):**
+**Available in our [references folder](https://github.com/locessentials/eng401-business-english-us/tree/main/unit1/week3/references):**
 - English PDF version
 - Spanish PDF version (auto-translated by HBR)
 
@@ -125,7 +125,7 @@ Provide:
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit1/week3/corporate-ethics.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit1/week3/corporate-ethics.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

@@ -21,7 +21,7 @@ We all need to understand that while we operate within many types of narratives 
 Do you have any comments about these conclusions about the Interculturally Competent Teamwork topic? Are there any additional resources or experiences you’d like to share to help shape our understanding of this big topic?
 
 ## 📥 Download this Content
-Find this file [on our repo](https://raw.githubusercontent.com/alainamb/uic_tr35-business-english-II/main/unit4/week10/icc-teamwork-conclusions.md) and download it.
+Find this file [on our repo](https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/unit4/week10/icc-teamwork-conclusions.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

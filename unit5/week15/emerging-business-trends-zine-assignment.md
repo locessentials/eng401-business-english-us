@@ -240,7 +240,7 @@ You'll mostly have full creative control over the cover design and the order in 
 ---
 
 ## 📥 Download this Content
-Find this file [on our repo](https://github.com/alainamb/uic_tr35-business-english-II/blob/main/unit5/week15/emerging-business-trends-zine-assignment.md) and download it.
+Find this file [on our repo](https://github.com/locessentials/eng401-business-english-us/blob/main/unit5/week15/emerging-business-trends-zine-assignment.md) and download it.
 
 ### 🤖 GAI Study Prompts
 Copy the downloaded content and try it with these prompts:

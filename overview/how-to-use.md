@@ -2,7 +2,7 @@
 layout: default
 title: How to Use these Course Contents
 parent: Overview
-nav_order: 5
+nav_order: 4
 ---
 
 # How to Use these Course Contents

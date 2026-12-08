@@ -7,7 +7,7 @@ nav_order: 5
 
 # About the Course Designer: Alaina Brandt
 
-<img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/overview/images/Brandt_SquareProfile.png" alt="Alaina Brandt" width="150" align="left" style="margin-right: 20px; margin-bottom: 10px;">
+<img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/Brandt_SquareProfile.png" alt="Alaina Brandt" width="150" align="left" style="margin-right: 20px; margin-bottom: 10px;">
 
 Hello, my name is Alaina Brandt, and I designed these course contents. I am a Spanish<>English translator, and I've taught translation and localization to hundreds of students in universities in the United States, China and Mexico. I have a master's degree in language, literature and translation, along with professional certificates from MIT in generative artificial intelligence, data science and machine learning, and web programming. I've served in the executive leadership of such professional associations as the American Translators Association and technical committee F43 on language services and products of ASTM International.
 
@@ -19,7 +19,7 @@ Here's wishing you a great deal of success as you work through this course!
 
 ## The LocEssentials Curriculum
 
-
+<img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/LocCapTransparentTilted.png" alt="Two toned baseball cap in blue with the phrase Loc in white lettering enclosed in a white square on the crown tilted up" width="150" align="left" style="margin-right: 20px; margin-bottom: 10px;">
 
 ## Acknowledgements
 

@@ -6,6 +6,8 @@ nav_order: 1
 
 # ENG401: Business English for the United States
 
+<img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/UIC_ClassCover.png" alt="Black eagle grasping snake silhouette inspired by Mexico’s flag on a UIC dark green circle with a burgundy background">
+
 Welcome to Business English, a course designed to deepen your understanding of business language and documentation in English across different professional contexts. This course focuses on specialized vocabulary, communication strategies, and document types essential for international business environments, particularly in the United States.
 
 ## 📱 Course Designer

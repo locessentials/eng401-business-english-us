@@ -6,7 +6,7 @@ nav_order: 11
 
 # Course Bibliography
 
-This bibliography is the collection of references that the course designer considers to be crucial for understanding the topics in the course outline and for building up communication skills in areas that are highly relevant to work in international business. 
+This bibliography is the collection of references that are used throughout this course, organized by unit. 
 
 ---
 

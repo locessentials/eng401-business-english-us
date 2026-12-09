@@ -4,11 +4,11 @@ description: "Eng401: Business English (U.S.)"
 # Use Just the Docs theme for sidebar navigation
 remote_theme: just-the-docs/just-the-docs
 
-# Color scheme (optional)
-color_scheme: uic
-
 # Favicon (optional)
 favicon_ico: "/images/favicon.ico"
+
+# Color scheme (optional)
+color_scheme: uic
 
 # Enable search
 search_enabled: true

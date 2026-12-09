@@ -5,7 +5,9 @@ parent: Overview
 nav_order: 5
 ---
 
-# About the Course Designer: Alaina Brandt
+# Course Design
+
+## Meet the Course Designer: Alaina Brandt
 
 <img src="https://raw.githubusercontent.com/locessentials/eng401-business-english-us/main/images/Brandt_SquareProfile.png" alt="Alaina Brandt" width="150" align="left" style="margin-right: 20px; margin-bottom: 10px;">
 

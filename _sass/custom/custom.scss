@@ -1,0 +1,45 @@
+// Custom styles for wiki
+
+// Sidebar nav links: hover and current page
+.nav-list .nav-list-item .nav-list-link:hover,
+.nav-list .nav-list-item .nav-list-link.active {
+  color: #1b5e20;
+}
+
+// Link hover color
+a:hover {
+  color: #1b5e20;
+}
+
+// Image styling
+.cover-img {
+  border-radius: 5px;
+}
+
+.img-styling {
+  width: 600px;
+  height: 400px;
+  object-fit: cover; // crops instead of distorting
+  border-radius: 5px;
+}
+
+.tip-circle {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  float: left;
+margin: 10px 15px 10px 0;
+}
+
+// clearfix so content after the paragraph doesn't wrap awkwardly
+.clear {
+  clear: both;
+  display: block;
+}
+
+// Simple two column table
+.columnas-iguales {
+  table-layout: fixed;
+  width: 100%;
+}
